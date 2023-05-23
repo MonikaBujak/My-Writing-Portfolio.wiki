@@ -1,4 +1,10 @@
-Hi! My name is Monika Bujak. Welcome to my Technical Writer's Portfolio :)
+Hi! My name is Monika Bujak. Welcome to my Technical Writer's Portfolio :) Hope you will enjoy it :)
+
+Firstly, I present you, my pride and joy, proposal of Network Slicing in 5G Mobile Network created in DITA XML. 
+
+More specifically, it is:
+- persuasive proposal prepared for the managers representing Communication Service Providers, who need to make quick decisions, possess general technical knowledge,  
+- profiled according to the level of presented technical information: Basic and Extended 
 
 # Table of Content
 1. [My Topic title](#Heading-1)
