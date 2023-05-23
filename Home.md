@@ -16,8 +16,9 @@ Firstly, I present you, my pride and joy, proposal of Network Slicing in 5G Mobi
 More specifically, it is:
 - persuasive proposal prepared for the managers representing Communication Service Providers, who need to make quick decisions, possess general technical knowledge,  
 - profiled according to the level of presented technical information: Basic and Extended.
-Basic:[Network Slicing in 5G - Basic](file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html)
-Extended: [Network Slicing in 5G - Extended](file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html)
+
+Basic:<a href="file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html">
+Extended: <a href="file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html">
 
 |Information Type|Description|
 ---|---
