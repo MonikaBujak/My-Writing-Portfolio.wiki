@@ -1,3 +1,5 @@
+Hi! My name is Monika Bujak. Welcome to my Technical Writer's Portfolio :)
+
 # Table of Content
 1. [My Topic title](#Heading-1)
 2. [My topic subtitle](#heading-2)
