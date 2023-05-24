@@ -1,10 +1,10 @@
-Hi! My name is Monika Bujak. Welcome to my Technical Writer's Portfolio :) Hope you will enjoy it :)
+Hi! My name is Monika Bujak. Welcome to my Technical Writer's Portfolio :)
 
 You will find here samples of my work, which includes proposal in DITA XML, inforgraphic, diagrams presenting processes and architectures.
 Hope you will enjoy it :)
 # Table of Content
 1. [Network Slicing in 5G Mobile Network](#Heading-1)
-2. [My topic subtitle](#heading-2)
+2. [Infographic](#heading-2)
 
 # Network Slicing in 5G Mobile Network
 Firstly, I present you, my pride and joy, proposal of Network Slicing in 5G Mobile Network created in DITA XML. 
@@ -14,7 +14,13 @@ More specifically, it is:
 - 
 - profiled according to the level of presented technical information: Basic and Extended
 
-**Basic** Proposal of Network Slicing in 5G Mobile Network:<a href="file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html">
+**Basic** Proposal of Network Slicing in 5G Mobile Network:
+<div align="left">
+      <a href="file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html">
+       <img src="C:\Users\bruna\Desktop\Network slicing\5G Network Slicing.jpg" style="width:100%;">
+      </a>
+</div>
+
 **Extended** Proposal of Network Slicing in 5G Mobile Network: <a href="file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html">
 
 |Information Type|Description|
