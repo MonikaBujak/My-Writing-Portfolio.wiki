@@ -16,8 +16,8 @@ More specifically, it is:
 
 **Basic** Proposal of Network Slicing in 5G Mobile Network:
 <div align="left">
-      <a href="file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html">
-       <img src="C:\Users\bruna\Desktop\Network slicing\5G Network Slicing.jpg" style="width:100%;">
+      <a href="(file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html)>
+         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
       </a>
 </div>
 
