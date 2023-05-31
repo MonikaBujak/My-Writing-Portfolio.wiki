@@ -21,5 +21,16 @@
 
 # Use Cases
 
+## Smart Factory
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/693033d1-1d4d-41f0-be7d-133347f06161)
+
+## Smart City
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/44a9c3ba-e06b-437d-8fc6-d8099fad996b)
+
+## Autonomous Vehicle
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/8375226b-d8ab-48c3-b9ed-e6c99ded2269)
 
 
