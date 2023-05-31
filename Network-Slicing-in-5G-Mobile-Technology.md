@@ -9,6 +9,7 @@ More specifically, it is:
 [Network Slicing in 5G - Extended](https://pawelbujak.pl/monika/index.html)
 
 Proposal 5G Network Slicing in 5G in **XML Editor**:
+![This is an image of Proposal in XML Editor]("C:\Users\bruna\Desktop\Network slicing\XML screenshot.png")
 
 |Information Type|Description|
 ---|---
