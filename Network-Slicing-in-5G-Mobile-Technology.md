@@ -9,7 +9,22 @@ More specifically, it is:
 [Network Slicing in 5G - Extended](https://pawelbujak.pl/monika/index.html)
 
 Proposal 5G Network Slicing in 5G in **XML Editor**:
-![This is an image of Proposal in XML Editor]("C:\Users\bruna\Desktop\Network slicing\XML screenshot.png")
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/df7cd663-f72a-42b9-a56c-6e54f630fc16)
+
+Proposal 5G Network Slicing in 5G in **Webhelp Responsive**:
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/a95054c0-fab9-4759-93f5-17338a76f662)
+
+With **interactive infographic**:
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/13a43e6d-4b4d-434d-b803-a62734b342cb)
+
+Proposal 5G Network Slicing in 5G in **PDF**:
+
+
+
+
 
 |Information Type|Description|
 ---|---
