@@ -22,6 +22,7 @@ With **interactive infographic**:
 
 Proposal 5G Network Slicing in 5G in **PDF**:
 
+[Network Slicing in 5G - Basic](https://github.com/MonikaBujak/My-Writing-Portfolio/blob/2501bdce9784ffc6029b09cb95fef8cbedfafd55/5G%20Network%20Slicing%20Basic%20Version.pdf)
 
 
 
