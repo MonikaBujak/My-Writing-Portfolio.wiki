@@ -19,7 +19,7 @@
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/e81d4470-859e-43ff-bcc8-ee6932e8a2fe)
 
-# Use Cases
+# Use Cases of Network Slicing
 
 ## Smart Factory
 
@@ -32,5 +32,47 @@
 ## Autonomous Vehicle
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/8375226b-d8ab-48c3-b9ed-e6c99ded2269)
+
+# Recursive Model of 5G Network Slicing
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/ca9f98e1-43d3-40de-86ef-de3561e0da8e)
+
+# Cloud Enabled Small Cell in 5G
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/eaf67edf-e76f-4e4d-9364-8e97caecd33c)
+
+# Cooperation of Network Operator and Service Provider in 5G Network Slicing
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/e6fc7b31-3e0e-4ffe-adfb-6035d1fd80e6)
+
+# Cooperation of Service Providers in 5G Network Slicing
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/dce35ed6-f81d-4d58-84ea-c0eb9f8e0fd5)
+
+# The Architecture of 5G RAN with the Controller Layer
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/94601f49-4294-4b6a-b23b-447088fe5cbf)
+
+# Network Slicing in RAN
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/633803cd-14cb-4684-9b91-7a9a9e0974cd)
+
+# Functional Split in 5G RAN
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/e953c6ae-95a0-48e2-86a1-aa1ed70f06f5)
+
+# Transport Network Architecture
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/79b69372-f47f-4d58-b522-e5ce2d721303)
+
+# Load Balancer in 5G Transport Network
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/0c4584e1-38c8-42cb-a920-1057e32dc7b2)
+
+
+
+
+
+
 
 
