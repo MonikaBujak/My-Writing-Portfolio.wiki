@@ -5,21 +5,21 @@
 
 # Features of Network Slice
 
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/eab2229b-3170-483b-9fb1-0fdb8d921d17)
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/4d171364-21ee-4502-9fdc-69b8ecee2eb7)
 
-# 5G Core
+# 5G Network Core
 
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/20cb1473-6853-42aa-85c2-1a2d7bc6143c)
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/c3c6e583-b3b1-409c-b9da-0aa01f932702)
 
 # Business Benefits of 5G Network Slicing
 
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/f9b60397-6838-402c-be29-5e24190ea427)
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/8993f805-41e3-45f0-b92d-d480b6e95331)
 
 # Drivers of 5G Network Slicing
 
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/46c02144-ad0c-4d8c-8f46-1def0191d0bc)
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/e81d4470-859e-43ff-bcc8-ee6932e8a2fe)
 
-# End-to end Network Slicing
+# Use Cases
 
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/b7283be5-6997-48a0-945d-656780c543ea)
+
 
