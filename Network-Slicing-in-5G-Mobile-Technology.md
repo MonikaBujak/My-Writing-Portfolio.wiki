@@ -1,19 +1,14 @@
-# Network Slicing in 5G Mobile Network
+# Description
+
 Firstly, I present you, my pride and joy, proposal of Network Slicing in 5G Mobile Network created in DITA XML. 
 
 More specifically, it is:
 - persuasive proposal prepared for the managers representing Communication Service Providers, who need to make quick decisions and possess general technical knowledge  
-- 
 - profiled according to the level of presented technical information: Basic and Extended
 
-**Basic** Proposal of Network Slicing in 5G Mobile Network:
-<div align="left">
-      <a href="(file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html)>
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
-      </a>
-</div>
+[Network Slicing in 5G - Extended](https://pawelbujak.pl/monika/index.html)
 
-**Extended** Proposal of Network Slicing in 5G Mobile Network: <a href="file:///C:/Users/bruna/Desktop/out/webhelp-responsive/index.html">
+Proposal 5G Network Slicing in 5G in **XML Editor**:
 
 |Information Type|Description|
 ---|---
