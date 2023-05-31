@@ -14,7 +14,7 @@ Preview:
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/df7cd663-f72a-42b9-a56c-6e54f630fc16)
 
-## Webhelp Responsive Preview and Link
+## Webhelp Responsive Preview
 
 Here is the preview and link to Webhelp Responsive page created in DITA XML and customized to include company logo, hidden navigation menu and **interactive infographic** in Executive Summary.
 
@@ -30,7 +30,7 @@ Preview:
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/13a43e6d-4b4d-434d-b803-a62734b342cb)
 
-## PDF Format Link
+## PDF Format
 Here are links to 2 versions of Network Slicing in 5G Proposal:
 
 Basic verison presents **less technical information**:
