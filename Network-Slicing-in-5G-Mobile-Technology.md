@@ -14,7 +14,7 @@ Preview:
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/df7cd663-f72a-42b9-a56c-6e54f630fc16)
 
-## Webhelp Responsive Preview
+## Webhelp Responsive
 
 Here is the preview and link to Webhelp Responsive page created in DITA XML and customized to include company logo, hidden navigation menu and **interactive infographic** in Executive Summary.
 
