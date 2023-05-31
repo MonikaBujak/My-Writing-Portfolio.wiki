@@ -43,4 +43,4 @@ Extended version presents **more technical information**:
 
 
 
-[monikabujak2010@gmail.com](mailto:monikabujak2010@gmail.com)
+For more information you can contact me: [monikabujak2010@gmail.com](mailto:monikabujak2010@gmail.com)
