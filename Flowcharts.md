@@ -7,6 +7,6 @@ The diagram presents how network operators cooperate with service providers in d
 
 # Registration for a Network Slice
 
-The diagram shows the stages of network slice registration: from user equipment through radio access network (RAN) to the 5G Core and cooperation of its network functions (AMF, SMF, NSSF) 
+The diagram shows the stages of network slice registration: from user equipment through radio access network (RAN) to the 5G Core and cooperation of its network functions (AMF, SMF, NSSF) in this process:
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/43716783-655f-470d-83a2-6da71633df0d)
