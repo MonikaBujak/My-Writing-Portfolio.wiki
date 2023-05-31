@@ -10,14 +10,17 @@ More specifically, it is:
 
 Here is the preview of my work in DITA XML. The content is profiled according to the level of technical information required by a manager - **Basic and Extended.**
 
+Preview:
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/df7cd663-f72a-42b9-a56c-6e54f630fc16)
 
 ## Webhelp Responsive Preview and Link
 
 Here is the preview and link to Webhelp Responsive page created in DITA XML and customized to include company logo, hidden navigation menu and **interactive infographic** in Executive Summary.
 
+Link:
 [Network Slicing in 5G - Extended](https://pawelbujak.pl/monika/index.html)
 
+Preview:
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/a95054c0-fab9-4759-93f5-17338a76f662)
 
 **Interactive Infographic**:
