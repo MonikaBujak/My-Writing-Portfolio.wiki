@@ -14,7 +14,7 @@ Here is the preview of my work in DITA XML. The content is profiled according to
 
 ## Webhelp Responsive Preview and Link
 
-Here is the preview and a link to Webhelp Responsive page created in DITA XML, with **interactive infographic** in Executive Summary.
+Here is the preview and link to Webhelp Responsive page created in DITA XML and customized to include company logo, hidden navigation menu and **interactive infographic** in Executive Summary.
 
 [Network Slicing in 5G - Extended](https://pawelbujak.pl/monika/index.html)
 
