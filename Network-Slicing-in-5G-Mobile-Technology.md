@@ -12,7 +12,7 @@ Here is the preview of my work in DITA XML. The content is profiled according to
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/df7cd663-f72a-42b9-a56c-6e54f630fc16)
 
-### Webhelp Responsive
+## Webhelp Responsive
 
 Here is the preview and a link to Webhelp Responsive page created in DITA XML, with **interactive infographic** in Executive Summary.
 
@@ -24,7 +24,7 @@ Here is the preview and a link to Webhelp Responsive page created in DITA XML, w
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/13a43e6d-4b4d-434d-b803-a62734b342cb)
 
-### PDF Format:
+## PDF Format:
 
 [Network Slicing in 5G - Basic](https://github.com/MonikaBujak/My-Writing-Portfolio/blob/2501bdce9784ffc6029b09cb95fef8cbedfafd55/5G%20Network%20Slicing%20Basic%20Version.pdf)
 
