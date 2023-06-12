@@ -123,27 +123,67 @@ More specifically CESC Manager:
 
 # Cooperation of Service Providers in 5G Network Slicing
 
+Even if customer’s requirements extend over the capabilities of one digital service provider, it is possible for multiple digital service providers to cooperate in fulfilling customer’s needs. 
+
+For instance, such cooperation is envisioned in roaming scenario as well as in case of specific business vertical’s request, as shown in Figure: Cooperation of Service Providers. In both cases, the need of extending network capabilities from one provider to the other has to be specified in SLA. 
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/dce35ed6-f81d-4d58-84ea-c0eb9f8e0fd5)
 
 # The Architecture of 5G RAN with the Controller Layer
 
+The disaggregation of CU from DU allows certain CU functionalities to be virtualized. The virtualization of RAN control functionalities in CU, as applications (APPs), is provided by the Controller Layer, as it is shown in Figure: The Architecture of 5G RAN with the Controller Layer. 
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/94601f49-4294-4b6a-b23b-447088fe5cbf)
 
+The APPs can run on northbound interface (NBI) over corresponding cross-slice (XSC) and intra-slice controller (ISC). 
+
+The Controller Layer is connected with gNB via the southbound interface (SoBI) and communicates with it through the RAN Controller Agent (RCA), which is situated in gNB and acts as a middleware. 
+
+In fact, each virtualized NF in CU or DU is connected to the Controller Layer via RCA. The capabilities of RCA involve the following: 
+* collects most recent information from NFs,
+* exposes the data from NFs to the Controller Layer,
+* assembles the analytics from UEs and RAN, regarding channel quality, power level, radio resource usage etc., and forwards it to the Controller Layer,
+* interfaces the re-configuration information from the Controller Layer to NFs in CU and DU. 
+
 # Network Slicing in RAN
+
+The slice awareness and slice selection is provided in radio access network (RAN) by the 3GPP specification: Release 15 for Next Generation-RAN. In line with this, slicing in RAN is envisioned as extremely flexible and adjustable. It foresees a number of scenarios to satisfy the requirements of tenants, such as: latency, data rate or number of connections. In some of these scenarios, the resources in RAN can be shared among different network slices provided that all the quality of service (QoS) requirements are maintained. 
+
+As shown in Figure: Network slicing in RAN, one PDU session can be initiated for one slice instance, namely the enhanced mobile broadband (eMBB) and low-latency enhanced mobile broadband (LL-eMBB). 
+
+One PDU session can comprise of one or a number of QoS flows. The incoming QoS flows, on the basis of their QoS profiles, are mapped to specific data radio bearers (DRBs) with assigned profiles and airtime. It also provides mobility management and data encryption.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/633803cd-14cb-4684-9b91-7a9a9e0974cd)
 
 # Functional Split in 5G RAN
 
+The baseline architecture of 5G RAN is comprised of the functional split, as shown in Figure: Functional Split, the baseband unit (BBU) is split into distributed unit (DU) and centralized unit (CU). 
+The significance of this architecture relies on the fact that multiple DUs can be connected to one CU located at next generation Node B (gNB), as shown in Figure: Functional Split. 
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/e953c6ae-95a0-48e2-86a1-aa1ed70f06f5)
 
 # Transport Network Architecture
+
+The transport network domain in 5G system must implement such technological solutions which provide high level of flexibility, allocate the radio resources efficiently, balance and optimize the traffic load. 
+
+The proposed solution involves functional split in RAN, which means dividing the baseband unit (BBU) into a distributed unit (DU) and a centralized unit (CU). This technological solution is the response to the densification of the traffic and need for the greater flexibility to serve diverse users. 
+
+The transport network becomes more modular and scalable. The single backhaul is divided into fronthaul, midhaul and backhaul, as shown in Figure: Transport Network Architecture, which enables greater flexibility and diversification.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/79b69372-f47f-4d58-b522-e5ce2d721303)
 
 # Load Balancer in 5G Transport Network
 
+Since transport network management is primarily based on IP routing, transport layer slicing mainly involves traffic routing and prioritization. This is accomplished by the load balancer, such as software-defined networking (SDN). 
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/0c4584e1-38c8-42cb-a920-1057e32dc7b2)
+
+Software-defined networking (SDN) not only intelligently steers, maintains and balances the traffic, but it is also responsible for:
+* creating and managing the transport slices
+* optimizing transport slices
+* orchestrating services and allocating resources on transport slices
+
+Higher level of modularity of transport network along with the intelligent traffic steering system enable efficient transport slice creation and management.
 
 
 
