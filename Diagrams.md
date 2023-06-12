@@ -185,6 +185,7 @@ The baseline architecture of 5G RAN is comprised of the functional split, as sho
 The significance of this architecture relies on the fact that multiple DUs can be connected to one CU located at next generation Node B (gNB), as shown in Figure 15: Functional Split. 
 
 **Figure 15: Functional Split**
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/e953c6ae-95a0-48e2-86a1-aa1ed70f06f5)
 
 # Transport Network Architecture
@@ -203,6 +204,7 @@ The transport network becomes more modular and scalable. The single backhaul is 
 Since transport network management is primarily based on IP routing, transport layer slicing mainly involves traffic routing and prioritization. This is accomplished by the load balancer such as software-defined networking (SDN). The difference between transport system with and without load balancer is shown in Figure 17: Load Balancer. 
 
 **Figure 17: Load Balancer**
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/0c4584e1-38c8-42cb-a920-1057e32dc7b2)
 
 Software-defined networking (SDN) not only intelligently steers, maintains and balances the traffic, but it is also responsible for:
