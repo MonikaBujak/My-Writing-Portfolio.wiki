@@ -11,9 +11,25 @@ Thus, the network slice is a separate, self-contained, and independently secured
 
 # Features of Network Slice
 
+Features of Network Slice:
+
+Since each network slice is a virtualized part of the physical network, it is:
+* highly scalable and flexible – can be configured instantly, on demand
+* isolated from other network slices – the breakdown or overload of one slice does not affect the functioning of the others
+* independently secured – each slice has its own security
+* end-to-end – from Data Centre to User Equipment through separate access, transport and core slices
+* automatized – the lifecycle of a network slice is automatically managed, which reduces the costs.
+
+Therefore, operators are provided with the exclusive capability to satisfy customer’s individual requirements and deliver them customized services in a cost-effective way.
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/4d171364-21ee-4502-9fdc-69b8ecee2eb7)
 
 # 5G Network Core
+
+One of the most fundamental characteristics of 5G core architecture is Control and User Plane Separation (CUPS) and Service Based Interface (SBI).
+
+More specifically, as shown in Figure: 5G Core Architecture, User Plane Function, (UPF) is separated from other network functions in 5G core and located closer to UE. The significance of UPF's location and proximity to UE lies in its responsibility for initiating a protocol data unit (PDU) session for incoming QoS flows. The closer UPF is to the UE, the faster its reaction time will be for incoming QoS flows, resulting in lower latency. 
+The remaining network functions provide rules and policies for PDU session, while freely communicating with each other. 
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/c3c6e583-b3b1-409c-b9da-0aa01f932702)
 
