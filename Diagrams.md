@@ -20,6 +20,7 @@ Since each network slice is a virtualized part of the physical network, it is:
 * automatized – the lifecycle of a network slice is automatically managed, which reduces the costs.
 
 **Figure 2: Features of Network Slice**
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/4d171364-21ee-4502-9fdc-69b8ecee2eb7)
 
 Therefore, operators are provided with the exclusive capability to satisfy customer’s individual requirements and deliver them customized services in a cost-effective way.
@@ -35,6 +36,7 @@ The significance of UPF's location and proximity to UE lies in its responsibilit
 The remaining network functions provide rules and policies for PDU session, while freely communicating with each other. 
 
 **Figure 3: 5G Core Architecture**
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/c3c6e583-b3b1-409c-b9da-0aa01f932702)
 
 # Business Benefits of 5G Network Slicing
@@ -100,6 +102,7 @@ The architecture of 5G network is based on the recursive model, presented in Fig
 In this way one service can be created out of the instances of already existing services or their parts. In the virtualized infrastructure, the recursive model allows the creation of the customized and independent instances of the network, i.e. “slices”, with dedicated resources and their own security. 
 
 **Figure 9: 5G Recursive Model**
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/ca9f98e1-43d3-40de-86ef-de3561e0da8e)
 
 # Cloud Enabled Small Cell in 5G
@@ -111,6 +114,7 @@ The data plane refers to the computing, storage and networking resources at the 
 The virtualization of those resources, their management and orchestration is performed using software-defined networking (SDN) approach. The example of this approach in cloud enabled small cell (CESC) is presented in Figure 10: Cloud Enabled Small Cell.
 
 **Figure 10: Cloud Enabled Small Cell**
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/eaf67edf-e76f-4e4d-9364-8e97caecd33c)
 
 1. The CESC Manager initiates SDN operations. 
@@ -150,6 +154,7 @@ For instance, such cooperation is envisioned in roaming scenario as well as in c
 The disaggregation of CU from DU allows certain CU functionalities to be virtualized. The virtualization of RAN control functionalities in CU, as applications (APPs), is provided by the Controller Layer, as it is shown in Figure 13: The Architecture of 5G RAN with the Controller Layer. 
 
 **Figure 13: The Architecture of 5G RAN with the Controller Layer**
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/94601f49-4294-4b6a-b23b-447088fe5cbf)
 
 The APPs can run on northbound interface (NBI) over corresponding cross-slice (XSC) and intra-slice controller (ISC). 
@@ -171,6 +176,7 @@ As shown in Figure 14: Network slicing in RAN, one PDU session can be initiated 
 One PDU session can comprise of one or a number of QoS flows. The incoming QoS flows, on the basis of their QoS profiles, are mapped to specific data radio bearers (DRBs) with assigned profiles and airtime. It also provides mobility management and data encryption.
 
 **Figure 14: Network Slicing in RAN**
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/633803cd-14cb-4684-9b91-7a9a9e0974cd)
 
 # Functional Split in 5G RAN
