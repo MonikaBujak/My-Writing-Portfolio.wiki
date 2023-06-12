@@ -9,6 +9,8 @@ Thus, the network slice is a separate, self-contained, and independently secured
 **Figure: 5G Network Slicing**
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9cff5e3b-9dd3-48ff-8110-2371ab492f82)
 
+[Figure: 5G Network Slicing](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9cff5e3b-9dd3-48ff-8110-2371ab492f82)
+
 
 # Features of Network Slice
 
