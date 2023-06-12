@@ -28,16 +28,29 @@ Therefore, operators are provided with the exclusive capability to satisfy custo
 
 One of the most fundamental characteristics of 5G core architecture is Control and User Plane Separation (CUPS) and Service Based Interface (SBI).
 
-More specifically, as shown in Figure: 5G Core Architecture, User Plane Function, (UPF) is separated from other network functions in 5G core and located closer to UE. The significance of UPF's location and proximity to UE lies in its responsibility for initiating a protocol data unit (PDU) session for incoming QoS flows. The closer UPF is to the UE, the faster its reaction time will be for incoming QoS flows, resulting in lower latency. 
+More specifically, as shown in Figure: 5G Core Architecture, User Plane Function, (UPF) is separated from other network functions in 5G core and located closer to UE. 
+
+The significance of UPF's location and proximity to UE lies in its responsibility for initiating a protocol data unit (PDU) session for incoming QoS flows. The closer UPF is to the UE, the faster its reaction time will be for incoming QoS flows, resulting in lower latency. 
+
 The remaining network functions provide rules and policies for PDU session, while freely communicating with each other. 
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/c3c6e583-b3b1-409c-b9da-0aa01f932702)
 
 # Business Benefits of 5G Network Slicing
 
+Benefits for Businesses:
+
+Businesses are offered network slicing as a platform, which provides a variety of benefits. The Figure: Business Benefits below presents the most significant benefits of network slicing for businesses. Furthermore, network slicing offers the same services as a private, dedicated network, however, in a more cost-efficient manner.
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/8993f805-41e3-45f0-b92d-d480b6e95331)
 
 # Drivers of 5G Network Slicing
+
+Network slicing is believed to be the most prominent technological advancement in 5G mobile network. The design and development of network slicing has been triggered in the face of the rapidly growing digitalization of the world, that is:
+* the increasing number of smart devices
+* the growth of multimedia services demanding higher data rates
+* the emergence of applications with specific requirements concerning throughput, latency and reliability
+* the emerging 5G era new use cases, such as autonomous vehicles, 4.0 industry, augmented reality
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/e81d4470-859e-43ff-bcc8-ee6932e8a2fe)
 
@@ -45,24 +58,65 @@ The remaining network functions provide rules and policies for PDU session, whil
 
 ## Smart Factory
 
+Network Slices in Smart Factory:
+
+As the complexity of the factory network increases, assigning each part of the network to a single, customized slice seems to be the best solution to ensure efficiency and seamless performance of the factory. Each part of the industrial site can be served by the specific, independent slice, which is designed to satisfy the demands of a specific part of the factory network. 
+
+For instance, one slice can provide high bandwidth and data collection of CCTV, another one can ensure seamless connectivity between multiple sensors, as shown in Figure: Smart Factory Network Slices. 
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/693033d1-1d4d-41f0-be7d-133347f06161)
 
 ## Smart City
+
+Network Slices in Smart City:
+
+Network slicing offers a solution by dividing a network into programmable slices that ensure optimal performance for various applications, as shown in Figure: Smart City Network Slices.
+
+More importantly, the slices can be managed, customized and secured independently, and not affect one anotherif one slice is overloaded or down. 
+
+For example, in the event of a disaster, Smart City residents can utilize their mobile phones to upload videos, photos, send messages, and make video calls. Despite the significant increase in data flow, emergency calls are not impacted. The emergency calls are part of a separate network slice that has its own network connection, ensured traffic load, priority, and security. Mobile operators can ensure a connection for emergency calls, even if the public network is overloaded.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/44a9c3ba-e06b-437d-8fc6-d8099fad996b)
 
 ## Autonomous Vehicle
 
+Network Slices in Autonomous Vehicle:
+
+One single, physical network is incapable of fulfilling all the requirements of autonomous vehicle. Instead, we need multiple, virtualized network slices, where, for instance, on slice can be for ultra-reliable, low-latency communication and separate one to support bandwidth-hungry applications, as shown in Figure: Autonomous Vehicle Network Slices. 
+Thus, network slicing is the most fundamental enabler of autonomous vehicles.
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/8375226b-d8ab-48c3-b9ed-e6c99ded2269)
 
 # Recursive Model of 5G Network Slicing
+
+The architecture of 5G network is based on the recursive model, presented in Figure: 5G Recursive Model. It allows each part of the network service to be instantiated and deployed repeatedly at different places, at the same time. 
+
+In this way one service can be created out of the instances of already existing services or their parts. In the virtualized infrastructure, the recursive model allows the creation of the customized and independent instances of the network, i.e. “slices”, with dedicated resources and their own security. 
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/ca9f98e1-43d3-40de-86ef-de3561e0da8e)
 
 # Cloud Enabled Small Cell in 5G
 
+Data Plane Virtualization in Cloud Enabled Small Cell:
+
+The data plane refers to the computing, storage and networking resources at the radio access node, edge cloud and data centre. 
+
+The virtualization of those resources, their management and orchestration is performed using software-defined networking (SDN) approach. The example of this approach in cloud enabled small cell (CESC) is presented in Figure: Cloud Enabled Small Cell.
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/eaf67edf-e76f-4e4d-9364-8e97caecd33c)
 
+1. The CESC Manager initiates SDN operations. 
+2. The resources from Main Data Centre are virtualised and instantiated into separate Light DC and allocated at the Small Cell to form the CESC. 
+3. The Virtualized Infrastructure Manager (VIM) controls all clusters of CESC. It is responsible for analysing, monitoring and optimizing the resources from all distributed CESCs.
+4. The resources from CESCs are used to design a network service in the SLA-complaint manner and offered to a tenant.
+
+The CESC Manager not only supervises and orchestrates the infrastructure of CESC, but also acts as a middleware between the infrastructure and tenants. 
+
+More specifically CESC Manager:
+* controls and orchestrates Light DC and small cell functions in the cloud environment
+* organizes the allocation of radio resources
+* coordinates the delivery of the services according to SLA
+* ensures the service fulfils SLA requirements
 # Cooperation of Network Operator and Service Provider in 5G Network Slicing
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/e6fc7b31-3e0e-4ffe-adfb-6035d1fd80e6)
