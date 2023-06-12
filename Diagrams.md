@@ -4,6 +4,8 @@ Definition of Network Slicing:
 
 Network slicing is a network architecture in 5G technology that enables the creation of multiple, virtualized, independent networks on a shared infrastructure, as shown in Figure: Network Slicing Architecture.The basic idea behind network slicing is to “slice” the existing infrastructure into multiple, virtual, end-to-end networks, which are highly programmable and scalable. 
 
+Thus, the network slice is a separate, self-contained, and independently secured part of the underlying network infrastructure. Each network slice is designed to fulfill the specific requirements of the tenant or a group of tenants, such as autonomous vehicle, smart factory or an application. Each network slice is highly programmable, scalable and has its own dedicated resources.
+
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9cff5e3b-9dd3-48ff-8110-2371ab492f82)
 
 
