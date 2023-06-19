@@ -1,10 +1,17 @@
-What is Draw.io?
+# What is Draw.io?
 
 Draw.io is free online diagram software. You can use it to create:
 
-- **Flowcharts**, 
-- **Unified Modelling Language  diagrams** to visually represent complexity of systems, 
-- **Entity Relationship diagrams** to show relations between entities scuh as people, objects, concepts.
+- **Flowcharts** to illustrate processes, 
+- **Unified Modelling Language  diagrams** to visually represent complexity of a system, 
+- **Entity Relationship diagrams** to show relations between entities such as people, objects or concepts,
 - **Database schema**,
 - **Business Process Modeling Notation diagrams** online to model steps of the planned business process,
-- **Circuit diagrams** and more...
+- **Circuit diagrams** to show physical arrangement of the wires and connected components,
+and more...
+
+It is an intuitive software that allows first-time users to get quickly familiarized with the tools of diagrams design.
+
+After reading this document you will know how to create simple diagram, more specifically to:
+
+- create
