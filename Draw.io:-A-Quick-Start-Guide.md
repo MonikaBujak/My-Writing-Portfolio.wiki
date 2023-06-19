@@ -15,3 +15,8 @@ It is an intuitive software that allows first-time users to get quickly familiar
 After reading this document you will know how to create simple diagram, more specifically to:
 
 - create
+
+Figure 1: The Draw.io main view
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/4b59dceb-6c52-4996-bcde-6333bd7bc4c5)
+
