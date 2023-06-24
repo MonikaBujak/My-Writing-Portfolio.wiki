@@ -44,8 +44,8 @@ or free disc space and folder on your device.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/7c0c909f-cdd5-4f65-8aa6-e2bc961383a9)
 
-4. Choose one of the following places where you want to save your project. 
-5. If necessary, log in to your account in the place you chose.
+4. Choose one of the following storage services where you want to save your project. 
+5. If necessary, log in to your account in the service you chose.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/be76cf5f-f2f4-40b4-955e-684bc3857fb7)
 
@@ -54,13 +54,19 @@ or free disc space and folder on your device.
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/24448314-44f5-4f2e-8311-2147210afa44)
 
 7. Write the name of your project.
-8. Select the type of diagram you want to create.
+8. Select the type of diagram you want to create. If you do not want to use any templates choose **PUSTY DIAGRAM**.
 9. Click on **UTWORZ** button.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/4ce4bda0-295e-4d6d-bb3d-d9377b90fb72)
 
 10. Choose the specific folder where you want to save your project.
-11. Your 
+
+## Result
+
+Here is the main view of draw.io. You can start creating.
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/79f5adf0-1ca7-417f-b679-a43f05f828af)
+
 
 
 
