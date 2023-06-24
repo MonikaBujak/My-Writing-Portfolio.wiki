@@ -78,11 +78,11 @@ In this guide, you will learn how to create an organization diagram of your comp
 ## Prerequisites
 
 * You have an account on one of the following storage services:
- - Google Drive,
- - OneDrive,
- - Dropbox,
- - GitHub,
- - GitLab,
+>  - Google Drive,
+>  - OneDrive,
+>  - Dropbox,
+>  - GitHub,
+>  - GitLab,
 or free disc space and folder on your device.
 
 * You have chosen the storage service and the folder where you want to save your project - [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
