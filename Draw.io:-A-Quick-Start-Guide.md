@@ -118,23 +118,27 @@ or free disc space and folder on your device.
 
 2. You chose the storage service where you want to save your project - [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
 
-3. You created the Organization diagram -  
-6. To edit the title of the diagram - double-click on it. 
-7. To change the details of the person - right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ**
+3. You created the Organization diagram -  [Organization Diagram: How to Create Organization Diagram](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#organization-diagram-how-to-create-organization-diagram)
+
+## Steps
+
+1. To edit the title of the diagram - double-click on it. 
+2. To change the details of the person - right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ**
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/1c2d6223-3d7c-4674-b996-67fb1aad1aa8)
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/3f330527-03e1-4f49-b729-614f1779a167)
 
-8. To change the avatar of the person - right-click on the person - **EDYTUJ OBRAZ** - drag and drop the image or write its url address.
-9. Click on **ZASTOSUJ**.
+3. To change the avatar of the person - right-click on the person - **EDYTUJ OBRAZ** - drag and drop the image or write its url address.
+4. Click on **ZASTOSUJ**.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/ad3f2bbd-3fd4-4fd6-a232-772471bed76c)
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/db8681be-9b0d-4e04-a80e-354e695a050e)
 
-10. To add a child to the diagram - hoover over the person the employee is related to.
-11. Hoover over the left, right or down arrow - click on one of the shapes.
+5. To add a child (subordinate) to a diagram - hoover over the person the child is subordinated to.
+6. Hoover over the down arrow - click on one of the shapes.
+7. Change the personal details - 
 
 
 
