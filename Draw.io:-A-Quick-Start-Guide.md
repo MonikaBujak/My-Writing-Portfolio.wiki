@@ -85,7 +85,7 @@ You have an account on one of the following storage services:
 * GitLab,
 or free disc space and folder on your device.
 
-You have chosen the storage service and the folder where you want to save your project. (#How to Get Started)
+You have chosen the storage service and the folder where you want to save your project - [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
 ## Steps
 
 
