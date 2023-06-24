@@ -34,7 +34,7 @@ You have an account on one of the following storage services:
 * Dropbox,
 * GitHub,
 * GitLab,
-or free disc space and the folder on the device you are working on.
+or free disc space and the folder on your device.
 
 ## Steps
 
