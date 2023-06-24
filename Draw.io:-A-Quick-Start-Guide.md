@@ -73,7 +73,7 @@ Here is the main view of draw.io. You can start creating.
 
 The Organization diagram provides an overall picture of the company’s hierarchy and employee reporting relationships.
 
-In this guide, you will learn how to create an organization diagram of your company in Draw.io. 
+You will learn how to create an organization diagram of your company in Draw.io. 
 
 ## Prerequisites
 
@@ -100,6 +100,25 @@ or free disc space and folder on your device.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/524ef39e-27b5-4109-ae50-8470252b2f38)
 
+# Organization Diagram: How to Edit Organization Diagram
+
+## Summary
+
+You will learn how to edit details of the organization diagram template in Draw.io
+
+## Prerequisite
+
+1. You have an account on one of the following storage services:
+  - Google Drive,
+  - OneDrive,
+  - Dropbox,
+  - GitHub,
+  - GitLab,
+or free disc space and folder on your device.
+
+2. You chose the storage service where you want to save your project - [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
+
+3. You created the Organization diagram -  
 6. To edit the title of the diagram - double-click on it. 
 7. To change the details of the person - right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ**
 
