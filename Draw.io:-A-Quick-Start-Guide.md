@@ -71,7 +71,21 @@ Here is the main view of draw.io. You can start creating.
 
 ## Summary
 
+The Organization diagram provides an overall picture of the company’s hierarchy and employee reporting relationships.
 
+In this guide, you will learn how to create an organization diagram of your company in Draw.io. 
 
+## Prerequisites
+
+You have an account on one of the following storage services:
+* Google Drive,
+* OneDrive,
+* Dropbox,
+* GitHub,
+* GitLab,
+or free disc space and folder on your device.
+
+You have chosen the storage service and the folder where you want to save your project. (#How to Get Started)
+## Steps
 
 
