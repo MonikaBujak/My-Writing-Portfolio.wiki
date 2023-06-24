@@ -136,9 +136,22 @@ or free disc space and folder on your device.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/db8681be-9b0d-4e04-a80e-354e695a050e)
 
-5. To add a child (subordinate) to a diagram - hoover over the person the child is subordinated to.
-6. Hoover over the down arrow - click on one of the shapes.
-7. Change the personal details - 
+# Organization Diagram: How to Add Person to Organization Diagram
+
+## Summary
+
+Nothing remains still in a company. Make sure to keep your organization chart up-to-date. 
+
+You will learn how to:
+* add new subordinate (child)
+* add new coordiante (sibling)
+
+
+1. To add a child (subordinate) - hoover over the person the child is subordinated to. Blue arrows will appear around this person.
+2. Hoover over the down arrow - click on one of the shapes. The entry for a subordiante is created.
+3. Change the personal details - right-click on the person - EDYTUJ DANE - write the personal details - click on ZASTOSUJ
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/58f0d3bf-389b-4d72-8a77-f94ec0a86c00)
 
 
 
