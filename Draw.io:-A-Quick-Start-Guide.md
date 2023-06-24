@@ -107,12 +107,16 @@ or free disc space and folder on your device.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/3f330527-03e1-4f49-b729-614f1779a167)
 
-8. To change the avatar of the person - right-click on the person - EDYTUJ OBRAZ - drag and drop the image or write its url address.
-9. Click on ZASTOSUJ.
+8. To change the avatar of the person - right-click on the person - **EDYTUJ OBRAZ** - drag and drop the image or write its url address.
+9. Click on **ZASTOSUJ**.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/ad3f2bbd-3fd4-4fd6-a232-772471bed76c)
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/db8681be-9b0d-4e04-a80e-354e695a050e)
+
+10. To add a child to the diagram - hoover over the person the employee is related to.
+11. Hoover over the left, right or down arrow - click on one of the shapes.
+
 
 
 
