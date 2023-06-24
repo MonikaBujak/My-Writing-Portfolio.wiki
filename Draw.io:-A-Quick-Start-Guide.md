@@ -10,7 +10,7 @@ Draw.io is free online diagram software. You can use it to create:
 - **Circuit diagrams** to show physical arrangement of the wires and connected components,
 and more...
 
-It is an intuitive software that allows first-time users to get quickly familiarized with the tools of diagrams design.
+It allows first-time users to get quickly familiarized with the tools of diagrams design.
 
 After reading this document you will know how to create simple diagram, more specifically to:
 
@@ -20,7 +20,23 @@ Figure 1: The Draw.io main view
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/4b59dceb-6c52-4996-bcde-6333bd7bc4c5)
 
-# How to Sign up
+# How to Get Started
+
+## Summary
+
+You can get started without login or registration. You just have to choose the place and the folder where you want to save your project.
+
+## Prerequisite
+
+You have an account on one of the following storage services:
+* Google Drive,
+* OneDrive,
+* Dropbox,
+* GitHub,
+* GitLab,
+or free disc space and the folder on the device you are working on.
+
+## Steps
 
 1. Open your browser.
 2. Navigate to the Draw.io Homepage (drawio.com)
@@ -28,19 +44,23 @@ Figure 1: The Draw.io main view
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/41b01c87-2094-4481-8a59-357b3e25a4b3)
 
-4. Choose where you want to save your project. Choose one of the following options and log in to your account there.
+4. Choose one of the following places where you want to save your project. 
+5. If necessary, log in to your account in the place you chose.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/be76cf5f-f2f4-40b4-955e-684bc3857fb7)
 
-5. Choose UTWóRZ NOWY DIAGRAM.
+6. Choose UTWóRZ NOWY DIAGRAM.
 
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/ff671e12-2494-42da-b6fd-0647aa40c0e5)
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/24448314-44f5-4f2e-8311-2147210afa44)
 
-6. Write the name of your project.
-7. Selects the type of diagram you want to create.
-8. Click on UTWORZ button.
+7. Write the name of your project.
+8. Select the type of diagram you want to create.
+9. Click on **UTWORZ** button.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/4ce4bda0-295e-4d6d-bb3d-d9377b90fb72)
+
+10. Choose the specific folder where you want to save your project.
+11. Your 
 
 
 
