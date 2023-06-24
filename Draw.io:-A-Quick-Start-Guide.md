@@ -67,6 +67,10 @@ Here is the main view of draw.io. You can start creating.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/79f5adf0-1ca7-417f-b679-a43f05f828af)
 
+# Organization Diagram: How to Create Organization Diagram
+
+## Summary
+
 
 
 
