@@ -42,7 +42,7 @@ or free disc space and folder on your device.
 2. Navigate to the Draw.io Homepage (drawio.com)
 3. Click on START or START NOW button.
 
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/41b01c87-2094-4481-8a59-357b3e25a4b3)
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/7c0c909f-cdd5-4f65-8aa6-e2bc961383a9)
 
 4. Choose one of the following places where you want to save your project. 
 5. If necessary, log in to your account in the place you chose.
