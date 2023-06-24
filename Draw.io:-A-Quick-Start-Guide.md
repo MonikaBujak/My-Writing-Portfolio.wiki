@@ -77,16 +77,46 @@ In this guide, you will learn how to create an organization diagram of your comp
 
 ## Prerequisites
 
-* You have an account on one of the following storage services:
->  - Google Drive,
->  - OneDrive,
->  - Dropbox,
->  - GitHub,
->  - GitLab,
+1. You have an account on one of the following storage services:
+  - Google Drive,
+  - OneDrive,
+  - Dropbox,
+  - GitHub,
+  - GitLab,
 or free disc space and folder on your device.
 
-* You have chosen the storage service and the folder where you want to save your project - [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
+2. You have chosen the storage service where you want to save your project - [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
 
 ## Steps
+
+1. Write the name of your project.
+2. Select **SCHEMAT ORGANIZACJI** - type of diagram.
+3. Click on **UTWORZ** button.
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/d94d1440-ff3f-44f4-8cc7-d147d2105a76)
+
+4. Choose the folder where you want to save your project.
+5. Your organization chart is ready to be edited.
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/524ef39e-27b5-4109-ae50-8470252b2f38)
+
+6. To edit the title of the diagram - double-click on it. 
+7. To change the details of the person - right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ**
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/1c2d6223-3d7c-4674-b996-67fb1aad1aa8)
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/3f330527-03e1-4f49-b729-614f1779a167)
+
+8. To change the avatar of the person - right-click on the person - EDYTUJ OBRAZ - drag and drop the image or write its url address.
+9. Click on ZASTOSUJ.
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/ad3f2bbd-3fd4-4fd6-a232-772471bed76c)
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/db8681be-9b0d-4e04-a80e-354e695a050e)
+
+
+
+
+
 
 
