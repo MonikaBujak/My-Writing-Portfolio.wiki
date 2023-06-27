@@ -17,7 +17,7 @@ After reading this document you will know how to create simple diagram, more spe
 - add and modify shapes, 
 - create connections between shapes,
 - add text on the shapes, empty diagram space, connector,
-- create and modify organization diagram from a template.
+- create and modify organization diagram using a template.
 
 Figure 1: The Draw.io main view
 
