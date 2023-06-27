@@ -27,7 +27,7 @@ Figure 1: The Draw.io main view
 
 ## Summary
 
-You can start without login or registration. You just have to choose the place and the folder where you want to save your project.
+You do not need login or registration to start. Choose the place and the folder where you want to save your project and create.
 
 ## Prerequisite
 
@@ -48,7 +48,7 @@ or free disc space and folder on your device.
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/7c0c909f-cdd5-4f65-8aa6-e2bc961383a9)
 
 4. Choose one of the following storage services where you want to save your project. 
-5. If necessary, log in to your account in the service you chose.
+5. If necessary, log in to your account in the service of your choice.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/be76cf5f-f2f4-40b4-955e-684bc3857fb7)
 
@@ -82,10 +82,10 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 ## Steps
 
-1. Drag and drop one of the shapes from the left-hand side **OGóLNE** menu. If you need more specific shapes press WIECEJ KSZAłTóW button and choose from the list. You can use the search field to search the specific icon or drag and drop it from your file system.
+1. Drag and drop one of the shapes from the left-hand side **OGóLNE** menu.
 2. If you need more specific shapes, press **WIECEJ KSZAłTóW** button and choose from the list. You can use the search field to search the specific shape or drag and drop it from your file system.
-3. Go to the right-hand side menu - STYL format panel
-4. Modify the style, colours, thickness of the lines, level of transparency etc.
+3. To modify the style, colours, thickness of the lines, level of transparency etc. go to the right-hand side menu - **STYL** format panel.
+
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9b42bea0-df63-4d49-9833-2e5270026673)
 
@@ -103,16 +103,15 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 1. Add a text label to your diagram:
 
-**On the Empty Space** - click on TEXT on the left-hand side menu or double-click on the empty space.
+On the Empty Space - click on TEXT on the left-hand side menu or double-click on the empty space.
 
-**On the Shape** - select the shape and start writing
+On the Shape - select the shape and start writing
 
-**On the Connector** - double click anywhere on the connector
+On the Connector - double click anywhere on the connector
 
 2. Write your own text.
 3. Left-click on your text.
-4. On the right-hand side menu click on the TEKST format panel.
-5. Choose the right font, size,colour etc.
+4. To modify the font, style, colour - on the right-hand side menu click on the **TEKST** format panel.
 
  
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/0273df0e-a216-4082-a376-a223536814f9)
@@ -122,16 +121,16 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 ## Summary
 
-You will learn how to create floated and fixed connectors bteween shapes and how to modify connectors.
+You will learn how to create floated and fixed connectors between shapes and how to modify them.
 
-* Floating Connectors - move around the perimeter of shapes as you move them around.
+* Floating Connectors - when you move shapes around, the connectors move around the perimeter of shapes.
 
-* Fixed Connectors - stay connected to fixed points on shapes, even when you move the shapes around.
+* Fixed Connectors - when you move shapes around, the connectors stay attached to fixed points on shapes.
 
 ## Prerequisites
 
 1. You have the main view of Draw.io opened- [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
-2. You have a shape on your diagram area - [How to Add and Modify Shapes/Icons](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-add-and-modify-shapesicons)
+2. You have at least two shapes on your diagram area - [How to Add and Modify Shapes/Icons](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-add-and-modify-shapesicons)
 
 ## Steps
 
@@ -139,7 +138,7 @@ Floated Connector:
 
 1. Hover over a shape. Blue directional arrows will appear around it.
 2. Click on one of the blue arrows and hover over the target shape.
-3. Drop the connectors end when the outline of the shape turns blue.
+3. Drop the connectors end when the outline of the shape turns **blue**.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9809f7da-0011-4eaa-9ae2-c75dc5fc351c)
 
@@ -148,14 +147,11 @@ Fixed Connector:
 1. Hover over the shape.
 2. You will see green fixed crossses around it.
 3. Click on one of the fixed crosses "X" and drag an arrow to the target shape.
-4. Drop the connectors end when the outline of the shape turns green.
+4. Drop the connectors end when the outline of the shape turns **green**.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/51f9d478-65b4-4cdd-bb13-43a4b6c054ee)
 
-Modify an arrow:
-
-1. Select an arrow.
-2. Use the drop down menu to modify it.
+5. to modify an arrow - select an arrow - use the drop down menu.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/77cfd90a-e22a-4eea-a816-a35e474ecf27)
 
@@ -164,21 +160,14 @@ Modify an arrow:
 
 ## Summary
 
+You will learn how to create an organization diagram of your company in Draw.io. 
+
 The Organization diagram provides an overall picture of the company’s hierarchy and employee reporting relationships.
 
-You will learn how to create an organization diagram of your company in Draw.io. 
 
 ## Prerequisites
 
-1. You have an account on one of the following storage services:
-  - Google Drive,
-  - OneDrive,
-  - Dropbox,
-  - GitHub,
-  - GitLab,
-or free disc space and folder on your device.
-
-2. You have chosen the storage service where you want to save your project - [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
+You have chosen the storage service where you want to save your project - [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
 
 ## Steps
 
@@ -189,18 +178,17 @@ or free disc space and folder on your device.
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/d94d1440-ff3f-44f4-8cc7-d147d2105a76)
 
 4. Choose the folder where you want to save your project.
-5. Double-click on the title of the diagram to edit it.
+5. To edit the title of the diagram - double-click on it.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/524ef39e-27b5-4109-ae50-8470252b2f38)
 
-6. Right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ** to change the personal details.
+6. To change the personal details - right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ**.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/1c2d6223-3d7c-4674-b996-67fb1aad1aa8)
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/3f330527-03e1-4f49-b729-614f1779a167)
 
-3. Right-click on the person - **EDYTUJ OBRAZ** - drag and drop the image of an avatar or write its url address.
-4. Click on **ZASTOSUJ**.
+3. To change the image of the avatar - right-click on the person - **EDYTUJ OBRAZ** - drag and drop the image or write its url address - click on **ZASTOSUJ**.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/ad3f2bbd-3fd4-4fd6-a232-772471bed76c)
 
@@ -210,11 +198,8 @@ or free disc space and folder on your device.
 
 ## Summary
 
-You will learn how to add new employees to your organization diagram - subordinates and coordiantes.
+You will learn how to add new employees to your organization diagram - subordinates (children) and coordiantes (siblings).
 
-You will learn how to:
-* add new subordinate (child)
-* add new coordiante (sibling)
 
 ## Prerequisites
 
