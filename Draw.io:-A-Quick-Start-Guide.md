@@ -24,7 +24,7 @@ Figure 1: The Draw.io main view
 
 ## Summary
 
-You can get started without login or registration. You just have to choose the place and the folder where you want to save your project.
+You can start without login or registration. You just have to choose the place and the folder where you want to save your project.
 
 ## Prerequisite
 
@@ -65,7 +65,28 @@ or free disc space and folder on your device.
 
 Here is the main view of draw.io. You can start creating.
 
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/79f5adf0-1ca7-417f-b679-a43f05f828af)
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/0522d2a6-adfe-484b-891d-c2592d0d732c)
+
+# How to Add and Modify Shapes/Icons
+
+## Summary
+
+You will learn how to find the specific shape you need for your diagram and how to customize it.
+
+## Prerequisites
+
+You have the main view of Draw.io opened- [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
+
+## Steps
+
+1.Press on one of the shapes/icons under OGóLNE heading. If you need more advanced/specific shapes press WIECEJ KSZAłTóW button and choose from the list.
+2. The shape/icon will appear on your canva.
+2. Go to the right side menu - STYL
+3. Choose the right style, colours, thickness of the lines, level of transparency etc.
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9b42bea0-df63-4d49-9833-2e5270026673)
+
+# How to Add and Modify Connections between Shapes
 
 # Organization Diagram: How to Create Organization Diagram
 
