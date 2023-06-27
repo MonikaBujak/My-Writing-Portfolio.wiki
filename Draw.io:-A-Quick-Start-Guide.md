@@ -18,7 +18,7 @@ After reading this document you will know how to create simple diagram, more spe
 
 Figure 1: The Draw.io main view
 
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/4b59dceb-6c52-4996-bcde-6333bd7bc4c5)
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/718f7a2a-1c55-4d20-9c0b-8573310388b2)
 
 # How to Get Started
 
@@ -86,7 +86,30 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9b42bea0-df63-4d49-9833-2e5270026673)
 
-# How to Add and Modify Connections between Shapes
+# How to Add and Modify Text
+
+## Summary
+
+You will learn how to add text to your shapes and how to customize it.
+
+## Prerequisites
+
+You have the main view of Draw.io opened- [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
+
+## Steps
+
+1. Press on TEXT on the left side menu.
+2. The text window will appear in your shape.
+3. Double click on it and write your own text.
+4. Left click on your text.
+5. On the right side menu choose the TEKST tab.
+6. Choose the right font, size,colour etc.
+
+ 
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/0273df0e-a216-4082-a376-a223536814f9)
+
+
+# How to Add and Modify Connections between Shapes/Icons
 
 # Organization Diagram: How to Create Organization Diagram
 
