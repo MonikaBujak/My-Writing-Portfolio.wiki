@@ -79,10 +79,10 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 ## Steps
 
-1.Press on one of the shapes/icons under OGóLNE heading. If you need more advanced/specific shapes press WIECEJ KSZAłTóW button and choose from the list.
+1. Press on one of the shapes/icons under OGóLNE heading. If you need more advanced/specific shapes press WIECEJ KSZAłTóW button and choose from the list.
 2. The shape/icon will appear on your canva.
-2. Go to the right side menu - STYL
-3. Choose the right style, colours, thickness of the lines, level of transparency etc.
+3. Go to the right side menu - STYL
+4. Choose the right style, colours, thickness of the lines, level of transparency etc.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9b42bea0-df63-4d49-9833-2e5270026673)
 
@@ -110,6 +110,16 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 
 # How to Add and Modify Connections between Shapes/Icons
+## Summary
+
+You will learn how to make different types of relations between shapes, entities.
+
+## Prerequisites
+
+1. You have the main view of Draw.io opened- [How to Get Started](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#how-to-get-started)
+2. You have a shape on your canva - 
+
+## Steps
 
 # Organization Diagram: How to Create Organization Diagram
 
