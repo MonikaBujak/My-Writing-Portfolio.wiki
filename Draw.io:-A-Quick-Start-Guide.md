@@ -103,7 +103,7 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 1. Add a text label to your diagram:
 
-On the Empty Space - click on TEXT on the left-hand side menu or double-click on the empty space.
+On the Empty Space - double-click on the empty space.
 
 On the Shape - select the shape and start writing
 
