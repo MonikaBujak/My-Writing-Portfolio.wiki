@@ -79,11 +79,9 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 ## Steps
 
-1. Drag and drop one of the shapes/icons from the left-hand side **OGóLNE** menu. 
-! If you need more advanced/specific shapes press WIECEJ KSZAłTóW button and choose from the list.
-! You can use the search field to search the specific icon or drag and drop it from your file system.
-2. The shape/icon will appear on your canva.
-3. Go to the right side menu - STYL
+1. Drag and drop one of the shapes/icons from the left-hand side **OGóLNE** menu. If you need more advanced/specific shapes press WIECEJ KSZAłTóW button and choose from the list. You can use the search field to search the specific icon or drag and drop it from your file system.
+2. The shape/icon will appear on your diagram area.
+3. Go to the right-hand side menu - to STYL format panel
 4. Choose the right style, colours, thickness of the lines, level of transparency etc.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9b42bea0-df63-4d49-9833-2e5270026673)
@@ -92,7 +90,7 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 ## Summary
 
-You will learn how to add text to your shapes, on the empty space and on the connector as well as how to customize it.
+You will learn how to add text label on the empty space, shapes and connectors as well as how to customize it.
 
 ## Prerequisites
 
@@ -110,7 +108,7 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 2. Write your own text.
 3. Left click on your text.
-4. On the right side menu choose the TEKST tab.
+4. On the right-hand side menu choose the TEKST tab.
 5. Choose the right font, size,colour etc.
 
  
@@ -121,7 +119,7 @@ You have the main view of Draw.io opened- [How to Get Started](https://github.co
 
 ## Summary
 
-You will learn how to make different types of relations between shapes or entities.
+You will learn how to make connections between shapes using connectors and how to modify connectors.
 
 ## Prerequisites
 
@@ -132,7 +130,7 @@ You will learn how to make different types of relations between shapes or entiti
 
 1. Hoover over a shape/icon. Blue arrows around it will appear.
 2. Hoover over one of the blue arrows.
-3. Choose the shape of the related entity.
+3. Click on one of the shapes.
  
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/cae19a09-83c8-477f-ab31-c6177e74bfc8)
 
@@ -143,6 +141,11 @@ To create a connected clone shape, only click on one of the blue arrows.
 
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/977a9d9d-34ec-4fd7-8a21-db937c1cd24b)
+
+6. Select an arrow.
+7. Use the drop down menu to modify it.
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/77cfd90a-e22a-4eea-a816-a35e474ecf27)
 
 
 # Organization Diagram: How to Create Organization Diagram
