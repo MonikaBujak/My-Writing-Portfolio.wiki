@@ -203,14 +203,25 @@ You will learn how to add new employees to your organization diagram - subordina
 
 ## Prerequisites
 
-You have an organization diagram - 
+You have created an organization diagram - [How to Create Organization Diagram](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Draw.io:-A-Quick-Start-Guide#organization-diagram-how-to-create-organization-diagram)
 
+## Steps
 
-1. To add a child (subordinate) - hover over the person the child is subordinated to. Blue arrows will appear around this person.
-2. Hover over the down arrow - click on one of the shapes. The entry for a subordiante is created.
-3. Change the personal details - right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ**
+Parent - Child Connection
+
+1. Hover over the parent of the child. Blue arrows will appear around this person.
+2. Hover over the **down** blue directional arrow - click on one of the shapes. The entry for a child is created.
+3. To change the personal details - right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ**.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/58f0d3bf-389b-4d72-8a77-f94ec0a86c00)
+
+
+Sibling Connection
+
+1. Hover over the existing sibling. Blue arrows will appear around this person.
+2. Hover over the **right or left **blue directional arrow - click on one of the shapes. The entry for a new sibling is created.
+3. To change the personal details - right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ**.
+
 
 
 
