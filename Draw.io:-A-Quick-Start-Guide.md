@@ -219,8 +219,11 @@ Parent - Child Connection
 Sibling Connection
 
 1. Hover over the existing sibling. Blue arrows will appear around this person.
-2. Hover over the **right or left **blue directional arrow - click on one of the shapes. The entry for a new sibling is created.
+2. Hover over the **right or left ** blue directional arrow - click on one of the shapes. The entry for a new sibling is created.
 3. To change the personal details - right-click on the person - **EDYTUJ DANE** - write the personal details - click on **ZASTOSUJ**.
+
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/9c9e4715-0561-424d-9fa4-e738247feb53)
+
 
 
 
