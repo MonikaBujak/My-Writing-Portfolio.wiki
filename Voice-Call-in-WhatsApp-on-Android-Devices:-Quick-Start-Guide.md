@@ -79,6 +79,12 @@ Make a Group Call by **Adding People from the Phone List**:
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/e43f20a8-28d9-467d-a62c-cc5140a63d86)
 
+Make a Group Call form an Individual Voice Call
+
+1. Make an individual voice call - [How to Make a voice Call](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Voice-Call-in-WhatsApp-on-Android-Devices:-Quick-Start-Guide#how-to-make-a-voice-call)
+2. Press   and   .
+3. Find a person form your phone list and press  .
+4. Press   if you want to add more people to your voice call.
 
 
 
