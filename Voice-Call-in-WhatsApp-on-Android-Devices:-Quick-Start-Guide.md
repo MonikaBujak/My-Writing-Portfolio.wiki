@@ -55,8 +55,8 @@ You will learn how to **make a group call**:
 
 ## Prerequisite
 
-* **You** must have **WhatsApp application downloaded** on your Android device
-* **The person you want to call** must have **WhatsApp application downloaded** on his/her device
+* **You** must have **WhatsApp application downloaded** on your Android device.
+* **The people you want to add to your group call ** must have **WhatsApp application downloaded** on their devices.
 
 ## Steps
 
