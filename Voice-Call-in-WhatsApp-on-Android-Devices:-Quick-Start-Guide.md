@@ -10,8 +10,22 @@ Voice Call in WhatsApp uses internet on your phone, not minutes from your phone 
 
 Still, you may be charged for data transfer. To avoid it, make sure you use free Wi-Fi connection.
 
+After reading this Quick Start Guide, you will learn how to:
+
+* make a voice call with a single person
+* make a voice call with a group of people
+* switch your voice call to a video call
+* create and share a link to a voice call
+
 # How to Make a Voice Call
 
+## Summary
 
+You will learn how to call to a single person.
+
+## Prerequisite
+
+* **You** must have **WhatsApp application downloaded** on your Android device
+* **The person you want to call** must have **WhatsApp application downloaded** on his/her device
 
 
