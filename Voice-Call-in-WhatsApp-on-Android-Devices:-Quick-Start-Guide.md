@@ -105,5 +105,8 @@ Each created link is unique and safe.
 
 1. Open WhatsApp.
 2. Press  ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/169264ff-2f2b-4cc2-b5fe-9a92a3aa2083) on the right side of the top menu.
-3. 
+3. Press  ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/3dabf2b2-a38d-42b9-8daa-9ff7932d3d57)
+4. Choose the type of a call - **TYP POLACZENIA**.
+5. Press - KOPIUJ LINK or UDOSTEPNIJ PRZEZ WHATSAPP or UDOSTEPNIJ LINK.
+6. Share this link with anyone you want to make a call with.
 
