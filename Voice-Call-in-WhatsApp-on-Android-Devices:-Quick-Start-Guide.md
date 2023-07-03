@@ -108,7 +108,7 @@ Each created link is unique and safe.
 3. Press  ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/6caa26bb-2bf3-47ec-ad6c-0d256e31c619)
 4. Choose the type of a call - **TYP POLACZENIA**.
 5. Press - **KOPIUJ LINK** or **WYŚLIJ LINK PRZEZ WHATSAPP** or **UDOSTEPNIJ LINK**.
-6. Share this link with anyone you want to make a call with.
+6. Share this link with anyone you want to join your call.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/3c631ba0-ca65-4d62-8b4b-0f47c8e4840c)
 
