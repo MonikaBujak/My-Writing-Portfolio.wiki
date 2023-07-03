@@ -32,7 +32,7 @@ You will learn how to call to a single person.
 
 1. Open WhatsApp
 2. Press  ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/169264ff-2f2b-4cc2-b5fe-9a92a3aa2083) on the right side of the top menu.
-3. Press ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/3d825564-2973-4fca-96fa-6544dc9fd0f4) in the left down corner.
+3. Press ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/669656b8-3438-430b-b3c6-ddcff0471074) in the left down corner.
 4. Find the person you want to call.
 5. Press ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/64898cc8-a20a-48a6-91f3-a4a509f3a0be) next to the person you want to call.
 
