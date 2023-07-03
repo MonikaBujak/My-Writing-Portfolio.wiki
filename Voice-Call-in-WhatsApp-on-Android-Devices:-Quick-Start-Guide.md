@@ -55,7 +55,7 @@ You will learn how to **make a group call**:
 ## Prerequisite
 
 * **You** must have **WhatsApp application downloaded** on your Android device.
-* **The people you want to add to your group call ** must have **WhatsApp application downloaded** on their devices.
+* **The people you want to add to your group call** must have **WhatsApp application downloaded** on their devices.
 
 ## Steps
 
@@ -87,4 +87,23 @@ Make a Group Call **from an Individual Voice Call**:
 
 ![Diagram bez tytułu drawio](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/ef001d9b-b3c9-4453-a5d5-b080fe568833)
 
+
+# How to Create and Share a Link to a Voice Call
+
+## Summary
+
+You can create a link to a WhatsApp Call and share it with a person or a chat group. They simply press on this link and join your call.
+
+Each created link is unique and safe.
+
+## Prerequisite
+
+* **You** must have **WhatsApp application downloaded** on your Android device.
+* **The people you want to share a link to your call with** must have **WhatsApp application downloaded** on their devices.
+
+## Steps
+
+1. Open WhatsApp.
+2. Press  ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/169264ff-2f2b-4cc2-b5fe-9a92a3aa2083) on the right side of the top menu.
+3. 
 
