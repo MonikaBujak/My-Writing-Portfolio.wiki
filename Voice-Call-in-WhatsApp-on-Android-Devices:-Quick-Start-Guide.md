@@ -63,6 +63,9 @@ You will learn how to **make a group call**:
 Make a Group Call in an **Already Existing Chat Group**:
 
 1. Open your chat group.
-2. 
+2. Press ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/7c45c294-cd0e-4fca-8a9c-6ef5d4904836) next to the name of your group.
+3. Confirm by pressing ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/72e193b2-16e1-4528-a156-1e3a97d07237)
+
+
 
 
