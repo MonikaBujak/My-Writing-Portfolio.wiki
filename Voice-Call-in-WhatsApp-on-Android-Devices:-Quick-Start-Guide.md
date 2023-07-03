@@ -66,6 +66,7 @@ Make a Group Call in an **Already Existing Chat Group**:
 2. Press ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/7c45c294-cd0e-4fca-8a9c-6ef5d4904836) next to the name of your group.
 3. Confirm by pressing ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/72e193b2-16e1-4528-a156-1e3a97d07237)
 
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/825793e3-6cac-4351-a883-2f9c4cf7c448)
 
 
 
