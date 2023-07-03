@@ -6,7 +6,7 @@ WhatsApp is available on iOS, KiOS and Android devices, as well as on a computer
 
 # What is Voice Call in WhatsApp?
 
-Voice Call in WhatsApp uses internet on your phone, not minutes from your phone subscription. You can call somebody who is abroad without extra charge on your phone subscription. 
+Voice Call in WhatsApp uses internet on your phone, not minutes from your phone subscription. You can call somebody who is abroad without extra charge to your phone subscription bill. 
 
 Still, you may be charged for data transfer. To avoid it, make sure you use free Wi-Fi connection.
 
@@ -38,6 +38,31 @@ You will learn how to call to a single person.
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/b985d506-b23f-453f-b37c-daedaf0b760e)
 
+## Result
 
+# How to Make a Group Voice Call
+
+## Summary
+
+Group Voice Call allows to make a **voice call for the group of up to 32 people**.
+
+It uses internet on your phone, not minutes from your phone subscription.
+
+You will learn how to **make a group call**:
+* in an already existing chat group, 
+* by adding people one by one from your phone list,
+* from an individual voice call.
+
+## Prerequisite
+
+* **You** must have **WhatsApp application downloaded** on your Android device
+* **The person you want to call** must have **WhatsApp application downloaded** on his/her device
+
+## Steps
+
+Make a Group Call in an **Already Existing Chat Group**:
+
+1. Open your chat group.
+2. 
 
 
