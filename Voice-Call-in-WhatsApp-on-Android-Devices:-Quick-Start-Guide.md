@@ -36,5 +36,6 @@ You will learn how to call to a single person.
 4. Find the person you want to call.
 5. Press ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/64898cc8-a20a-48a6-91f3-a4a509f3a0be) next to the person you want to call.
 
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/6a9badb5-557e-4214-aee7-27e235504113)
 
 
