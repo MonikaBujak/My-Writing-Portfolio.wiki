@@ -21,7 +21,7 @@ After reading this Quick Start Guide, you will learn how to:
 
 ## Summary
 
-You will learn how to call to a single person.
+You will learn how to make a call to a single person.
 
 ## Prerequisite
 
