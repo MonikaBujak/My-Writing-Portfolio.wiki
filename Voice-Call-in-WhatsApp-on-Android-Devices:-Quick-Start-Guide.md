@@ -68,5 +68,12 @@ Make a Group Call in an **Already Existing Chat Group**:
 
 ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/825793e3-6cac-4351-a883-2f9c4cf7c448)
 
+Make a Group Call by **Adding People from the Phone List**:
+
+1. Open WhatsApp.
+2. Press    ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/169264ff-2f2b-4cc2-b5fe-9a92a3aa2083)   on the right side of the top menu.
+3. Press   ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/669656b8-3438-430b-b3c6-ddcff0471074)   in the left down corner.
+4. Press   ![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/6e712abd-56ea-4f11-a739-ea82fcca4b17)
+
 
 
