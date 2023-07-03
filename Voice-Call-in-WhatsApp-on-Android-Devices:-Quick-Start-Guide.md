@@ -28,4 +28,12 @@ You will learn how to call to a single person.
 * **You** must have **WhatsApp application downloaded** on your Android device
 * **The person you want to call** must have **WhatsApp application downloaded** on his/her device
 
+## Steps
+
+1. Open WhatsApp
+2. Press 
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/60bee72e-4e71-4c65-861d-a925b7427e4f)
+3. Find the person you want to call
+4. Press 
+
 
