@@ -5,10 +5,10 @@ You will find here samples of my work, which includes proposal in DITA XML, info
 Hope you will enjoy it :)
 
 # Table of Content
-1. [Network Slicing in 5G Mobile Network](#Heading-1)
+1. [Network Slicing in 5G Mobile Technology](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/5G-Network-Slicing-in-DITA-XML)
 2. [Diagrams](#heading-2)
 3. [Draw.io: A Quick Start Guide](#heading-3)
 4. [Flowcharts](#heading-4)
 5. [Infographic: 5G Network Slicing](#heading-5)
 6. [Information Architecture Design: Travel Agency Website](#heading-6)
-7. [Voice Call in WhatsApp on Android Devices: A Quick Start Guide](#heading-7) [Voice Call in WhatsApp on Android Devices: A Quick Start Guide](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Voice-Call-in-WhatsApp-on-Android-Devices:-Quick-Start-Guide)
+7. [Voice Call in WhatsApp on Android Devices: A Quick Start Guide](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Voice-Call-in-WhatsApp-on-Android-Devices:-Quick-Start-Guide)
