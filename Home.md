@@ -6,7 +6,7 @@ Hope you will enjoy it :)
 
 # Table of Content
 1. [Network Slicing in 5G Mobile Technology](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/5G-Network-Slicing-in-DITA-XML)
-2. [Diagrams](#heading-2)
+2. [Diagrams](https://github.com/MonikaBujak/My-Writing-Portfolio/wiki/Diagrams)
 3. [Draw.io: A Quick Start Guide](#heading-3)
 4. [Flowcharts](#heading-4)
 5. [Infographic: 5G Network Slicing](#heading-5)
