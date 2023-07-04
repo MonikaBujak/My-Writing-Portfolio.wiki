@@ -1,1 +1,1 @@
-![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/21f56b15-2342-4847-8a4b-c1a652f75e6f)
+![image](https://github.com/MonikaBujak/My-Writing-Portfolio/assets/127039532/74c80027-fbb8-4d7c-aee1-cbc5e3262593)
