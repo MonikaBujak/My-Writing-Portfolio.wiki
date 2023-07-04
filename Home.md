@@ -6,4 +6,9 @@ Hope you will enjoy it :)
 
 # Table of Content
 1. [Network Slicing in 5G Mobile Network](#Heading-1)
-2. [Infographic](#heading-2)
+2. [Diagrams](#heading-2)
+3. [Draw.io: A Quick Start Guide](#heading-3)
+4. [Flowcharts](#heading-4)
+5. [Infographic: 5G Network Slicing](#heading-5)
+6. [Information Architecture Design: Travel Agency Website](#heading-6)
+7. [Voice Call in WhatsApp on Android Devices: A Quick Start Guide](#heading-7)
